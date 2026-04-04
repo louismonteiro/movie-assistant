@@ -1,6 +1,8 @@
 node_modules/
 .env
 .DS_Store
-ts-google-adk/last_update.txt
-ts-google-adk/media.json
-ts-google-adk/watchlist.json
+**/last_update.txt
+**/media.json
+**/watchlist.json
+**/__pycache__/**
+**/.adk/**
